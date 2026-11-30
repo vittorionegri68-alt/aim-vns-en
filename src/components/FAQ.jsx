@@ -1,5 +1,5 @@
-﻿// FAQ.jsx — AI'm by VNS EN
-// v2.0 — copy rewritten for non-technical audience — june 2026
+﻿// FAQ.jsx: AI'm by VNS EN
+// v2.0: copy rewritten for non-technical audience, june 2026
 import { useState } from 'react'
 import { qanda } from '../data/qanda.jsx'
 

@@ -1,4 +1,4 @@
-# AI'm by VNS — Website EN
+# AI'm by VNS: Website EN
 
 Stack: React 18 + Vite + Vercel
 Language: English (international version)
@@ -37,7 +37,7 @@ npm run preview
 - [ ] Validate schema via Rich Results Test
 - [ ] Activate N8N blog workflow (manually disable timeout after import)
 
-## IMPORTANT — vercel.json
+## IMPORTANT: vercel.json
 
 The vercel.json file contains NO redirects block for subdomains
 (en.aim-vns.com). Subdomains use headers block only.

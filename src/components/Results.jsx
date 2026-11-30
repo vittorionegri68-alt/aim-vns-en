@@ -1,5 +1,5 @@
-﻿// Results.jsx — AI'm by VNS EN
-// v2.0 — copy rewritten for non-technical audience — june 2026
+﻿// Results.jsx: AI'm by VNS EN
+// v2.0: copy rewritten for non-technical audience, june 2026
 import { useEffect, useRef, useState } from 'react'
 
 const cases = [

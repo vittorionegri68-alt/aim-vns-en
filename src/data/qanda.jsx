@@ -1,5 +1,5 @@
-﻿// AI'm by VNS — qanda.jsx EN
-// v2.0 — questions rewritten from the client perspective — june 2026
+﻿// AI'm by VNS: qanda.jsx EN
+// v2.0: questions rewritten from the client perspective, june 2026
 export const qanda = [
   {
     q: "Why does my business not show up when someone searches on ChatGPT?",

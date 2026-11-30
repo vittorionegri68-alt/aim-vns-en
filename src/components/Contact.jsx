@@ -1,5 +1,5 @@
-﻿// Contact.jsx — AI'm by VNS EN
-// v2.0 — copy rewritten for non-technical audience — june 2026
+﻿// Contact.jsx: AI'm by VNS EN
+// v2.0: copy rewritten for non-technical audience, june 2026
 import { useState } from 'react'
 import { config } from '../config.js'
 
