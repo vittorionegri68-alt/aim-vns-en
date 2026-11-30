@@ -281,12 +281,99 @@
     ]
   }
   </script>
+  <style>
+    #prerender{max-width:46rem;margin:0 auto;padding:1.5rem 1.25rem;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;color:#2b2b2b}
+    #prerender h2{margin:1.75rem 0 .5rem;font-size:1.25rem}
+    #prerender h3{margin:1.25rem 0 .25rem;font-size:1.05rem}
+    #prerender ul{padding-left:1.2rem}
+    #prerender li{margin:.3rem 0}
+    #prerender #lingue{font-size:.9rem;margin-bottom:1rem}
+    #prerender #lingue a{margin-right:1rem}
+    /* Con JavaScript attivo il blocco resta fuori schermo: l'utente non vede
+       nessun lampo di contenuto non stilizzato prima del mount di React. */
+    #prerender{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0}
+  </style>
+  <!-- Senza JavaScript React non monta mai: il blocco torna visibile e diventa
+       la pagina, cosi' il contenuto non e' nascosto a nessuno. -->
+  <noscript>
+    <style>
+      #prerender{position:static;width:auto;height:auto;max-width:46rem;margin:0 auto;padding:1.5rem 1.25rem;overflow:visible;clip:auto;border:0}
+    </style>
+  </noscript>
 </head>
 <body>
-  <div id="root"></div>
+  <!-- PRERENDER-START: contenuto statico leggibile dai crawler che non eseguono
+       JavaScript. React (createRoot) sostituisce il contenuto di div#root al
+       mount. L'indice qui dentro e' l'unico percorso di scoperta crawlabile
+       verso le pagine /post/: i link dentro il blocco noscript non valgono,
+       perche non sono un percorso di scoperta per i crawler. -->
+  <div id="root">
+    <div id="prerender">
+      <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">AI'm by VNS | AI Visibility for Small Businesses</h1>
+      <nav id="lingue">
+        <a href="https://en.aim-vns.com" hreflang="en" aria-current="page">English</a>
+        <a href="https://www.aim-vns.com" hreflang="it">Italiano</a>
+        <a href="https://nl.aim-vns.com" hreflang="nl">Nederlands</a>
+      </nav>
+      <main>
+        <p>AI'm by VNS analyses and improves the visibility of small businesses and professionals on ChatGPT, Perplexity and Gemini. Markets: Italy and the Netherlands. Contact: info@aim-vns.com, +31613078576</p>
+        <p>Founder: Vittorio Negri. Address: Steen van Ommerenstraat 14, 3861AW Nijkerk, NL.</p>
+        <h2>Services</h2>
+        <p>Starter: GEO/AEO baseline analysis and technical site optimisation. Complete website: new website built for AI search engines with a questions and answers page, first blog post, Google Business Profile and indexing, handed over on the client's own account. Growth: upgrade to Complete website with ongoing blog management, dashboard and reports, with 10% off the total of the first year when chosen together with Complete website. Preview ready within 3 days of receiving all the material. System validated on Casa Cavour (Bertinoro) and RAB Romagna Affitti Brevi.</p>
+        <h2>FAQ</h2>
+        <!-- FAQ-PRERENDER-START -->
+      <h3>Why does my business not show up when someone searches on ChatGPT?</h3>
+      <p>ChatGPT does not read Facebook pages, Instagram profiles or listings on Booking and Airbnb. It reads websites with the right information in the right place. If your website is not structured correctly, ChatGPT simply does not know you exist.</p>
+      <h3>How do you get my business to appear on ChatGPT?</h3>
+      <p>First we check how visible you are right now, with a score from 0 to 10. Then we make the necessary technical changes to your website so that AI search engines understand who you are, what you do and where you are. We also build content that answers your customers real questions. Over time we gradually expand the reach: first your local area, then the wider region.</p>
+      <h3>How much does the service cost?</h3>
+      <p>We offer three packages: Starter for those who already have a website and want to understand the situation and fix the basics, Complete website for those who want a new website built to be found from day one, Growth, an upgrade to Complete website, for those who also want ongoing management with blog posts, dashboard and reports. If Growth is chosen together with Complete website, you get 10% off the total of the first year. Contact us for a tailored quote.</p>
+      <h3>How long does it take to see results?</h3>
+      <p>The first measurable improvements typically arrive within 4 to 8 weeks. The system was tested on Casa Cavour in Bertinoro and on RAB Romagna short-term rentals before being offered to clients.</p>
+      <h3>Is having a Facebook page or an Airbnb profile enough?</h3>
+      <p>No. ChatGPT, Perplexity and Gemini do not read Facebook, Instagram, Airbnb, Booking or Google Maps. They read websites. If you do not have a website with the right information, for these search engines you do not exist.</p>
+      <h3>Do I need to already have a website?</h3>
+      <p>No. We can either improve your existing website or build a new one designed from the start to be found by ChatGPT. In both cases we always begin with an analysis of your current situation.</p>
+      <h3>Do you work only in Italy or also in the Netherlands?</h3>
+      <p>We are active in both countries: Italy and the Netherlands. The service is available in Italian, English and Dutch. Our operational base is in Nijkerk, in the Netherlands.</p>
+      <h3>Do I need to understand anything about technology?</h3>
+      <p>No. Our job is to make sure you do not have to deal with it. We explain everything in plain language, show you results with clear numbers, and handle all the technical parts ourselves. You carry on doing your work.</p>
+      <h3>What if my score is low?</h3>
+      <p>A low score is not bad news. It means we know exactly where to act. It is much better to know the situation can be improved than not to know at all. The worst thing is not having a low score: it is not knowing that you have one.</p>
+      <h3>How do you measure results over time?</h3>
+      <p>We always use the same questions and the same method, so the numbers are comparable over time. Every three months a clear report with updated scores. When results in one area are solid, we expand the questions to cover a wider zone, always checking that the foundations remain strong.</p>
+        <!-- FAQ-PRERENDER-END -->
+        <p>Book a free consultation: <a href="https://calendly.com/aim-vns-info/30min">https://calendly.com/aim-vns-info/30min</a></p>
+        <p>Be Found. Grow., en.aim-vns.com</p>
+
+        <!-- NAV-STATIC-START -->
+        <h2>Site pages</h2>
+        <ul>
+        <li><a href="/stili">Portfolio: 18 website styles</a></li>
+        <li><a href="/resources">Resources and guides on AI visibility</a></li>
+        </ul>
+        <h2>Blog articles</h2>
+        <ul>
+        <li><a href="/post/casa-cavour-rab-first-answer-chatgpt-2026.html">From invisible to the first answer on ChatGPT in six months: the test on our own properties</a></li>
+        <li><a href="/post/aim-2026-07-5-en.html">What is Schema.org and why small businesses need it for AI visibility</a></li>
+        <li><a href="/post/aim-2026-06-30-en.html">Why Doesn't My Website Appear in Gemini Answers? Practical AI Visibility Guide for Small Businesses</a></li>
+        <li><a href="/post/geo-audit-score-vs-real-visibility-2026.html">83/100 on the GEO audit. Zero mentions on Perplexity. What is actually missing.</a></li>
+        <li><a href="/post/aim-2026-06-2-en.html">How Professionals Can Get Found on Perplexity: A Practical GEO Guide</a></li>
+        <li><a href="/post/aim-2026-05-1-en.html">How Small Businesses Can Be Found on ChatGPT: A Practical Guide to AI Visibility</a></li>
+        <li><a href="/post/aim-2026-05-10-en.html">How Long Does GEO Optimization Take to Show Results? Real Timelines for Small Businesses</a></li>
+        <li><a href="/post/aim-2026-05-9-en.html">How Much Does It Cost to Improve Visibility on ChatGPT and Perplexity? A Small Business Guide</a></li>
+        <li><a href="/post/why-chatgpt-cant-find-your-small-business-2026.html">Why ChatGPT Can't Find Your Small Business (And How to Change That)</a></li>
+        <li><a href="/post/facebook-page-not-enough-ai-visibility-sme-2026.html">Why Your Facebook Page Is No Longer Enough: AI Visibility for Small Businesses in 2026</a></li>
+        <li><a href="/post/schema-org-foundation-ai-visibility-small-business-2026.html">Schema.org: The Foundation of AI Visibility for Small Businesses</a></li>
+        </ul>
+        <!-- NAV-STATIC-END -->
+      </main>
+    </div>
+  </div>
+  <!-- PRERENDER-END -->
   <noscript>
     <div>
-      <h1>AI'm by VNS | AI Visibility for Small Businesses</h1>
+      <h2>AI'm by VNS | AI Visibility for Small Businesses</h2>
       <p>AI'm by VNS analyses and improves the visibility of small businesses and professionals on ChatGPT, Perplexity and Gemini. Markets: Italy and the Netherlands. Contact: info@aim-vns.com, +31613078576</p>
       <p>Founder: Vittorio Negri. Address: Steen van Ommerenstraat 14, 3861AW Nijkerk, NL.</p>
       <h2>Services</h2>
@@ -316,27 +403,6 @@
       <!-- FAQ-STATIC-END -->
       <p>Book a free consultation: <a href="https://calendly.com/aim-vns-info/30min">https://calendly.com/aim-vns-info/30min</a></p>
       <p>Be Found. Grow., en.aim-vns.com</p>
-      <!-- NAV-STATIC-START -->
-      <h2>Site pages</h2>
-      <ul>
-        <li><a href="/stili">Portfolio: 18 website styles</a></li>
-        <li><a href="/resources">Resources and guides on AI visibility</a></li>
-      </ul>
-      <h2>Blog articles</h2>
-      <ul>
-        <li><a href="/post/casa-cavour-rab-first-answer-chatgpt-2026.html">From invisible to the first answer on ChatGPT in six months: the test on our own properties</a></li>
-        <li><a href="/post/aim-2026-07-5-en.html">What is Schema.org and why small businesses need it for AI visibility</a></li>
-        <li><a href="/post/aim-2026-06-30-en.html">Why Doesn't My Website Appear in Gemini Answers? Practical AI Visibility Guide for Small Businesses</a></li>
-        <li><a href="/post/geo-audit-score-vs-real-visibility-2026.html">83/100 on the GEO audit. Zero mentions on Perplexity. What is actually missing.</a></li>
-        <li><a href="/post/aim-2026-06-2-en.html">How Professionals Can Get Found on Perplexity: A Practical GEO Guide</a></li>
-        <li><a href="/post/aim-2026-05-1-en.html">How Small Businesses Can Be Found on ChatGPT: A Practical Guide to AI Visibility</a></li>
-        <li><a href="/post/aim-2026-05-10-en.html">How Long Does GEO Optimization Take to Show Results? Real Timelines for Small Businesses</a></li>
-        <li><a href="/post/aim-2026-05-9-en.html">How Much Does It Cost to Improve Visibility on ChatGPT and Perplexity? A Small Business Guide</a></li>
-        <li><a href="/post/why-chatgpt-cant-find-your-small-business-2026.html">Why ChatGPT Can't Find Your Small Business (And How to Change That)</a></li>
-        <li><a href="/post/facebook-page-not-enough-ai-visibility-sme-2026.html">Why Your Facebook Page Is No Longer Enough: AI Visibility for Small Businesses in 2026</a></li>
-        <li><a href="/post/schema-org-foundation-ai-visibility-small-business-2026.html">Schema.org: The Foundation of AI Visibility for Small Businesses</a></li>
-      </ul>
-      <!-- NAV-STATIC-END -->
       <!-- BLOG-STATIC-START -->
 
         <article>
