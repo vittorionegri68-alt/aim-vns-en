@@ -2,7 +2,7 @@
 
 Stack: React 18 + Vite + Vercel
 Language: English (international version)
-Style: AI Dark Brutalist — Oswald 700 + Inter
+Style: AI Dark Brutalist, Oswald 700 + Inter
 Brand Identity: v1.0 (01/05/2026)
 
 ## Run locally
@@ -41,7 +41,7 @@ npm run preview
 
 The vercel.json file contains NO redirects block for subdomains
 (en.aim-vns.com). Subdomains use headers block only.
-Redirects only for the root domain (www) — otherwise ERR_TOO_MANY_REDIRECTS.
+Redirects only for the root domain (www), otherwise ERR_TOO_MANY_REDIRECTS.
 
 ## File structure
 
