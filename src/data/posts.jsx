@@ -36,8 +36,18 @@ export const posts = [
       "etichetta": "Casa Cavour as the first answer on ChatGPT, Perplexity, Google and Claude, with a visibility score of 100 out of 100 (Geoptie audit, 29 September 2026)"
     },
     {
+      "tipo": "link",
+      "testo": "https://www.casa-cavour.com",
+      "etichetta": "Casa Cavour, holiday home in Bertinoro"
+    },
+    {
       "tipo": "paragrafo",
       "testo": "Romagna Affitti Brevi is a case still in progress, and it is only fair to describe it that way. It is already the first answer on ChatGPT, but on Perplexity it still sits behind the large OTAs and portals. It is the property halfway through the journey: the method works, the work is not finished."
+    },
+    {
+      "tipo": "link",
+      "testo": "https://www.romagna-short-stay.com",
+      "etichetta": "Romagna Short Stay, holiday apartments in Romagna"
     },
     {
       "tipo": "titoletto",
