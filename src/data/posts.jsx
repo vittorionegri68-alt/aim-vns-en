@@ -4,6 +4,122 @@
 
 export const posts = [
 {
+  "id": "questions-to-ask-whoever-builds-your-website-2026",
+  "titolo": "Five questions to ask anyone who offers to build your website",
+  "data": "2026-12-14",
+  "categoria": "AI Visibility",
+  "sommario": "Buying a website is like buying a suit: you can take one off the peg or have one made. Neither is wrong, as long as you know which one you are buying. Five questions to ask any supplier, before you sign.",
+  "metaTitolo": "Five questions to ask before you buy a website | AI'm by VNS",
+  "metaDescrizione": "Before you choose who builds your site: who owns it, what it costs a year, how you change a line, what you take with you, how results are measured.",
+  "contenuto": [
+    {
+      "tipo": "paragrafo",
+      "testo": "Think about buying a suit for an occasion that matters. You can walk into a shop, try on what is on the rail, and be out in half an hour with something that fits. If you are lucky the assistant offers to take it in at the waist or shorten the sleeves. Or you can go to a tailor, who asks what the occasion is before he reaches for the tape, shows you cloth, looks at the pictures you brought, runs up a basted fitting, puts it on you, adds a pocket where you actually need one, and cuts the finished jacket only once you have said yes."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "Neither route is wrong. Off the peg is right for most occasions, it costs less and you have it today. The trouble starts when you think you bought one and you bought the other. Websites work the same way, with one extra catch: the difference does not show on the day it is delivered. It shows six months later."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "So the questions below are not there to rule anyone out. They are there to tell you, before you sign, which of the two products is in front of you. Ask them of everyone: an agency, a freelancer, a platform that builds the site on its own. Ask them of me too."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "1. Who owns the website, exactly?"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "The tailor hands you the suit and the suit is yours. With a website the answer is less obvious, because a site is three separate things and they can belong to three different people: the domain, which is the address, the files, which are the site itself, and the content, meaning the words and the photographs. Ask who holds each one, and ask for the domain to be registered in your name rather than the supplier's. A good answer is specific and you can check it in two minutes. A vague answer is also an answer."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "2. What does it cost per year, all in?"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "What a suit costs and what it costs to keep are two different numbers. Plenty of quotes show you the first one and leave out the second. Ask for the full annual figure: domain, hosting, platform licence, any add-ons, maintenance, support. Then ask what happens in a year when you do not pay. Does the site go dark, stay up but locked, or disappear altogether."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "3. How do I change a line of text?"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "Do not let anyone explain this one. Ask to watch it happen: a sentence changed and a price changed, live, while you are in the room. Then ask who is allowed to do it, how long it takes and whether it is included. There is a wide gap between you change it yourself in two minutes, we change it within two working days, and changes are billed by the hour. Three different products, all of them legitimate, all worth knowing about in advance."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "4. If I move to someone else, what do I take with me?"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "This is the question people ask least and the one that costs most when they have not asked it. It is worth changing trade for a moment here, from the tailor to the shoemaker, because shoes explain it better."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "When you have shoes made to measure, the maker does not begin with leather. He begins with your foot, and carves a wooden last: the form the shoe is then built around. The shoes are the product, but the last is the work. Every measurement, every correction, every asymmetry of your foot ends up in that piece of wood. It is also why the second pair costs less than the first and arrives sooner. The last already exists."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "Now the real question, and anyone who has had shoes made knows it. The day you want your next pair from a different maker, do you have the last, or does it stay on your old maker's shelf and have to be cut again from scratch?"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "A website is exactly the same shape of problem. The pages are the shoes. The data is the last: the enquiries that came through the form, the bookings, the customer accounts, the history of what happened. Some platforms let you download the site but not the database, so what you carry out starts empty. You get the pages and nobody inside them. Other platforms do not export at all, and the only route is to rebuild and keep the domain."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "So ask it twice over. Can I take the shoes, and can I take the last? Ask in what format, and ask to run the export before you sign rather than on the day you leave."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "5. How will we know whether it is working?"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "A suit works if you wear it. A site works if it brings someone through the door. Ask which number will tell you, six months from now, whether this went well. Ask how it is measured and how often you get to see it. If the answer is visits, ask whose visits and from where."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "There is one more question worth adding, and two years ago it did not exist: what happens when a customer skips the search engine and asks ChatGPT directly. That is a different measurement from visits and it is checked differently, as we set out in the [[Casa Cavour and Romagna Affitti Brevi case|casa-cavour-rab-first-answer-chatgpt-2026]]. Be wary of anyone who shows you a high score and stops there. A technical score is not the same as actually being named in the answers, and we have seen a site score [[83 out of 100 on the audit with zero mentions on one engine|geo-audit-score-vs-real-visibility-2026]]."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "The question almost nobody asks"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "A good tailor does not vanish after the wedding. Two or three months later he calls to ask how the suit is wearing, whether you are still happy with it, whether you want it taken in or let out. Not because he needs to sell you something, but because his trade is the suit on you, not the suit on the hanger."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "With websites, almost nobody asks what happens after handover. That is precisely where a site stops working: not on the day it goes live, but in the month nobody updates it any more. So ask it plainly. After delivery, who looks at this, and how often? If the answer is that you should get in touch if you need anything, you have bought off the peg. That may suit you perfectly well. The point is that now you know."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "Who actually asks these questions"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "Usually not a technical person. Usually someone whose business runs on word of mouth and who has noticed that word of mouth alone has stopped being enough: a trade business, a guesthouse, a small professional practice. No marketing department, no time to learn a new trade, and often a nagging sense of having already paid for something they never fully understood."
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "That person needs three concrete things. The domain and the content registered in their name, so changing their mind does not mean starting over. Someone measuring the outcome with a number they can verify, rather than with reassurance. And someone still looking at the site after handover and adapting it, because the questions customers ask this year are not the questions they asked last year."
+    },
+    {
+      "tipo": "titoletto",
+      "testo": "One last thing, in good faith"
+    },
+    {
+      "tipo": "paragrafo",
+      "testo": "There is no right answer to these five questions. There is a clear answer and a vague one. A supplier who answers all five precisely, including the parts you would rather not hear, is a supplier worth having. One who talks around them has just told you what you needed to know, and it cost you nothing."
+    },
+  ],
+  "attivo": true
+},
+{
   "id": "casa-cavour-rab-first-answer-chatgpt-2026",
   "titolo": "From invisible to the first answer on ChatGPT in six months: the test on our own properties",
   "data": "2026-09-29",
