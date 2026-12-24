@@ -96,7 +96,7 @@ export default function SitiWeb() {
               color: '#AAAAAA', lineHeight: 1.75, marginBottom: '36px',
               maxWidth: '560px',
             }}>
-              We have 18 starting styles, each with a distinct visual identity. They are reference points, not cages: colours, fonts and structure are fully customised in every detail.
+              We have a collection of starting styles, each with a distinct visual identity. They are reference points, not cages: colours, fonts and structure are fully customised in every detail.
             </p>
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}>
@@ -112,7 +112,7 @@ export default function SitiWeb() {
                 onMouseOver={e => e.currentTarget.style.opacity = '0.85'}
                 onMouseOut={e => e.currentTarget.style.opacity = '1'}
               >
-                Explore 18 styles
+                Explore all styles
               </a>
 
             </div>
