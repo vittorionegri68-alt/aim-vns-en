@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Generator | AI'm by VNS</title>
+  <meta name="description" content="A site built to measure on your answers, with no template. Seven groups of questions and you download the complete site. Beta by invitation: request your code." />
+  <link rel="canonical" href="https://en.aim-vns.com/digital-suite/site-generator" />
+  <link rel="alternate" hreflang="it" href="https://www.aim-vns.com/digital-suite/site-generator" />
+  <link rel="alternate" hreflang="en" href="https://en.aim-vns.com/digital-suite/site-generator" />
+  <link rel="alternate" hreflang="nl" href="https://nl.aim-vns.com/digital-suite/site-generator" />
+  <link rel="alternate" hreflang="x-default" href="https://www.aim-vns.com/digital-suite/site-generator" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://en.aim-vns.com/digital-suite/site-generator" />
+  <meta property="og:title" content="Site Generator | AI'm by VNS" />
+  <meta property="og:description" content="The configurator that builds your site to measure from your answers. Beta by invitation." />
+  <meta property="og:image" content="https://en.aim-vns.com/og-image.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://en.aim-vns.com/digital-suite/site-generator#page",
+        "url": "https://en.aim-vns.com/digital-suite/site-generator",
+        "name": "Site Generator | AI'm by VNS",
+        "description": "Configurator that generates a made-to-measure site from the owner's answers, with no template. In beta, access by invitation.",
+        "inLanguage": "en",
+        "isPartOf": {"@type":"WebSite","@id":"https://en.aim-vns.com/#website","url":"https://en.aim-vns.com/"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://en.aim-vns.com/digital-suite/site-generator#breadcrumb",
+        "itemListElement": [
+          {"@type":"ListItem","position":1,"name":"Home","item":"https://en.aim-vns.com/"},
+          {"@type":"ListItem","position":2,"name":"Digital Suite","item":"https://en.aim-vns.com/digital-suite"},
+          {"@type":"ListItem","position":3,"name":"Site Generator","item":"https://en.aim-vns.com/digital-suite/site-generator"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: #080808; color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased; line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .contenitore { max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px,4vw,64px); }
+    .colonna { max-width: 720px; }
+
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px clamp(24px,4vw,64px);
+      border-bottom: 1px solid #141414;
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(8,8,8,0.92); backdrop-filter: blur(8px);
+    }
+    .nav-logo { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .nav-logo span { color: #A0782A; }
+    .nav-back { font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: #777; transition: color 0.2s; }
+    .nav-back:hover { color: #fff; }
+
+    .hero { padding: clamp(56px,8vw,112px) 0 clamp(40px,5vw,64px); }
+    .etichetta {
+      display: inline-block;
+      font-size: 10px; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: #080808; background: #A0782A;
+      padding: 5px 10px; margin-bottom: 24px;
+    }
+    .hero-title {
+      font-family: 'Oswald', sans-serif; font-weight: 700;
+      font-size: clamp(38px,6vw,68px); line-height: 1.05;
+      text-transform: uppercase; margin-bottom: 28px;
+    }
+    .hero-title span { color: #A0782A; }
+    p.testo { font-size: clamp(15px,1.3vw,18px); color: #AAAAAA; line-height: 1.7; margin-bottom: 18px; }
+    p.testo strong { color: #ffffff; font-weight: 600; }
+
+    .azioni { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 32px; }
+    .bottone {
+      display: inline-block; border: 0; cursor: pointer; font-family: 'Inter', sans-serif;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #080808; background: #A0782A;
+      padding: 15px 30px; transition: opacity 0.2s;
+    }
+    .bottone:hover { opacity: 0.85; }
+    .bottone:disabled { opacity: 0.5; cursor: default; }
+    .bottone-vuoto {
+      display: inline-block;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #A0782A;
+      border: 1px solid #2A2A2A; padding: 14px 28px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .bottone-vuoto:hover { border-color: #A0782A; color: #fff; }
+    .nota-azione { font-size: 13px; color: #6E6E6E; }
+
+    .sezione { padding: clamp(56px,7vw,96px) 0; border-top: 1px solid #141414; }
+    .intestazione { display: flex; align-items: center; margin-bottom: clamp(32px,4vw,56px); }
+    .intestazione-titolo { font-size: 10px; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: #A0782A; white-space: nowrap; }
+    .intestazione-linea { height: 1px; flex: 1; background: #141414; margin: 0 1.5rem; }
+    .intestazione-conta { font-size: 10px; color: #222; letter-spacing: 0.15em; }
+
+    .passi { list-style: none; counter-reset: p; max-width: 900px; }
+    .passi li {
+      counter-increment: p;
+      border-top: 1px solid #141414; padding: 20px 0 20px 58px;
+      position: relative; font-size: clamp(14px,1.1vw,16px); color: #AAAAAA; line-height: 1.7;
+    }
+    .passi li:last-child { border-bottom: 1px solid #141414; }
+    .passi li::before {
+      content: counter(p, decimal-leading-zero);
+      position: absolute; left: 0; top: 21px;
+      font-family: 'Oswald', sans-serif; font-weight: 700;
+      font-size: 13px; color: #A0782A; letter-spacing: 0.2em;
+    }
+    .passi strong {
+      display: block; color: #ffffff; font-weight: 700;
+      font-family: 'Oswald', sans-serif; font-size: 20px;
+      text-transform: uppercase; letter-spacing: 0.02em; margin-bottom: 4px;
+    }
+
+    .griglia { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: #141414; }
+    .cella { background: #0a0a0a; padding: clamp(24px,2.4vw,36px) clamp(20px,2vw,28px); }
+    .cella h3 {
+      font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 19px;
+      text-transform: uppercase; line-height: 1.1; margin-bottom: 1rem;
+    }
+    .filetto { width: 24px; height: 1px; background: #1A1A1A; margin-bottom: 1rem; }
+    .cella p { font-size: clamp(13px,1vw,15px); color: #AAAAAA; line-height: 1.7; }
+
+    .riquadro { border-left: 2px solid #A0782A; padding: 20px 24px; background: #0c0c0c; max-width: 900px; margin-top: 32px; }
+    .riquadro p { font-size: 15px; color: #AAAAAA; line-height: 1.7; }
+    .riquadro strong { color: #ffffff; }
+
+    .siti { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: #141414; }
+    .sito { background: #0a0a0a; padding: clamp(24px,2.4vw,36px) clamp(20px,2vw,28px); transition: background 0.2s; }
+    .sito:hover { background: #101010; }
+    .sito-tipo { font-size: 10px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #A0782A; margin-bottom: 12px; }
+    .sito-nome { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 19px; text-transform: uppercase; margin-bottom: 10px; }
+    .sito-desc { font-size: 14px; color: #AAAAAA; line-height: 1.7; margin-bottom: 14px; }
+    .sito-url { font-size: 12px; color: #666; }
+
+    form { margin-top: 32px; max-width: 620px; }
+    .campo { margin-bottom: 22px; }
+    .campo label {
+      display: block; font-size: 11px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: #AAAAAA; margin-bottom: 8px;
+    }
+    .campo .aiuto { display: block; font-size: 13px; color: #6E6E6E; font-weight: 400; letter-spacing: 0; text-transform: none; margin-top: 4px; }
+    .campo input[type=text], .campo input[type=email], .campo textarea {
+      width: 100%; background: #0c0c0c; border: 1px solid #242424;
+      color: #fff; font-family: 'Inter', sans-serif; font-size: 15px;
+      padding: 13px 14px; outline: none; transition: border-color 0.2s;
+    }
+    .campo input:focus, .campo textarea:focus { border-color: #A0782A; }
+    .campo textarea { resize: vertical; min-height: 92px; }
+    .esca { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    .consenso { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 26px; }
+    .consenso input { margin-top: 5px; accent-color: #A0782A; }
+    .consenso label { font-size: 14px; color: #AAAAAA; line-height: 1.6; }
+    .consenso a { color: #A0782A; text-decoration: underline; text-underline-offset: 3px; }
+
+    .esito { margin-top: 18px; font-size: 15px; display: none; }
+    .esito.ok { color: #7BC47F; display: block; }
+    .esito.ko { color: #E08A7B; display: block; }
+
+    .footer {
+      border-top: 1px solid #141414;
+      padding: 32px clamp(24px,4vw,64px);
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 16px;
+    }
+    .footer-brand { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .footer-brand span { color: #A0782A; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a { font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #777; transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-copy { font-size: 12px; color: #555; }
+
+    @media (max-width: 1100px) {
+      .griglia, .siti { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .griglia, .siti { grid-template-columns: 1fr; }
+      .intestazione-conta { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="https://en.aim-vns.com" class="nav-logo"><span>AI'</span>M BY VNS</a>
+    <a href="/digital-suite" class="nav-back">&#8592; Digital Suite</a>
+  </nav>
+
+  <header class="hero">
+    <div class="contenitore">
+      <span class="etichetta">Beta, by invitation</span>
+      <h1 class="hero-title">Site <span>Generator</span></h1>
+      <div class="colonna">
+        <p class="testo">
+          You answer seven groups of questions about your business and at the end you download a complete site: pages, text, the ten questions your customers actually ask with their answers, two articles and every file needed for ChatGPT, Perplexity and Gemini to read you.
+        </p>
+        <p class="testo">
+          <strong>No template.</strong> The site is built to measure on what you tell us: the text is about your business, the questions are the ones your customers ask, the visual style is your choice. It is not a ready-made scheme with your details dropped into it.
+        </p>
+        <p class="testo">
+          <strong>The site is yours, in one file.</strong> You publish it where you like, you change it when you like, there is no monthly subscription and no platform holding your pages hostage.
+        </p>
+      </div>
+      <div class="azioni">
+        <a href="https://site-generator.aim-vns.com" class="bottone" target="_blank" rel="noopener">Open the configurator</a>
+        <a href="#richiedi-codice" class="bottone-vuoto">I do not have a code</a>
+      </div>
+      <p class="nota-azione" style="margin-top:14px;">A personal invitation code is needed to get in.</p>
+    </div>
+  </header>
+
+  <section class="sezione">
+    <div class="contenitore">
+      <div class="intestazione">
+        <div class="intestazione-titolo">How it works</div>
+        <div class="intestazione-linea"></div>
+        <div class="intestazione-conta">01 - 07</div>
+      </div>
+      <ol class="passi">
+        <li><strong>Business</strong>Field, contacts, address. If you have an Airbnb listing, we take photographs and details from there so you do not retype them.</li>
+        <li><strong>Services</strong>What you offer, at what price, what is included and what is not.</li>
+        <li><strong>Voice</strong>How you speak to your customers, the words you use, who your competitors are. That is how the text ends up sounding like you.</li>
+        <li><strong>Questions</strong>The ten questions you always get. The configurator drafts them and you correct them before confirming.</li>
+        <li><strong>Facts and proof</strong>Owner, legal details, verifiable numbers. Without these no AI engine trusts you.</li>
+        <li><strong>Look</strong>Logo, photographs and the visual style, chosen from our portfolio and then adapted to your colours.</li>
+        <li><strong>Review</strong>You check everything, generate the site and download the file.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <div class="contenitore">
+      <div class="intestazione">
+        <div class="intestazione-titolo">What you get</div>
+        <div class="intestazione-linea"></div>
+        <div class="intestazione-conta">01 - 04</div>
+      </div>
+      <div class="griglia">
+        <div class="cella">
+          <h3>The complete site</h3>
+          <div class="filetto"></div>
+          <p>Every page, the text, the optimised photographs and the blog, in a project that runs on its own.</p>
+        </div>
+        <div class="cella">
+          <h3>The files for AI engines</h3>
+          <div class="filetto"></div>
+          <p>Structured schema, llms.txt, ai.txt, robots and sitemap: the part that decides whether an AI assistant cites you or ignores you.</p>
+        </div>
+        <div class="cella">
+          <h3>The publishing instructions</h3>
+          <div class="filetto"></div>
+          <p>A step by step guide to putting it online for free, plus a chapter on keeping it alive over time.</p>
+        </div>
+        <div class="cella">
+          <h3>Full control</h3>
+          <div class="filetto"></div>
+          <p>No lock-in: the files are yours and you can move them to any hosting, with or without us.</p>
+        </div>
+      </div>
+
+      <div class="riquadro">
+        <p><strong>We are in beta.</strong> The configurator works and produces real sites, but we are still testing it on fields other than our own. That is why access is by invitation: every code is personal and exists so we can follow who uses it closely, not to chase numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sezione">
+    <div class="contenitore">
+      <div class="intestazione">
+        <div class="intestazione-titolo">Sites built with the same method</div>
+        <div class="intestazione-linea"></div>
+        <div class="intestazione-conta">01 - 04</div>
+      </div>
+      <p class="testo colonna" style="margin-bottom:32px;">These are online and indexed. They were built by hand on the same structure the configurator now produces on its own.</p>
+      <div class="siti">
+        <a href="https://casa-cavour.com" class="sito" target="_blank" rel="noopener">
+          <p class="sito-tipo">Holiday home</p>
+          <p class="sito-nome">Casa Cavour</p>
+          <p class="sito-desc">An apartment in Bertinoro. The first site the whole method was validated on.</p>
+          <p class="sito-url">casa-cavour.com &#8599;</p>
+        </a>
+        <a href="https://www.romagna-affitti-brevi.it" class="sito" target="_blank" rel="noopener">
+          <p class="sito-tipo">Holiday rental portal</p>
+          <p class="sito-nome">Romagna Affitti Brevi</p>
+          <p class="sito-desc">Houses and apartments in Romagna, bookable without intermediaries.</p>
+          <p class="sito-url">romagna-affitti-brevi.it &#8599;</p>
+        </a>
+        <a href="https://s40.nl" class="sito" target="_blank" rel="noopener">
+          <p class="sito-tipo">Bike workshop</p>
+          <p class="sito-nome">S40 Bike Service</p>
+          <p class="sito-desc">A workshop in Nijkerk, the Netherlands. Outside tourism and in two languages, to show the method is not only for holiday homes.</p>
+          <p class="sito-url">s40.nl &#8599;</p>
+        </a>
+        <a href="https://links.casa-cavour.com" class="sito" target="_blank" rel="noopener">
+          <p class="sito-tipo">Instagram landing</p>
+          <p class="sito-nome">Link in bio</p>
+          <p class="sito-desc">The page behind the profile link, with contacts and direct booking.</p>
+          <p class="sito-url">links.casa-cavour.com &#8599;</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sezione" id="richiedi-codice">
+    <div class="contenitore">
+      <div class="intestazione">
+        <div class="intestazione-titolo">Request your code</div>
+        <div class="intestazione-linea"></div>
+        <div class="intestazione-conta">Beta</div>
+      </div>
+      <p class="testo colonna">
+        Want to try the configurator? Tell us two things about you and we send you a personal code. We answer by hand, usually within one working day.
+      </p>
+
+      <form id="codice-form" novalidate>
+        <div class="campo">
+          <label for="nome">Name and surname</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" />
+        </div>
+
+        <div class="campo">
+          <label for="email">Email <span class="aiuto">This is where the code arrives. Required.</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+        </div>
+
+        <div class="campo">
+          <label for="lavoro">What you do <span class="aiuto">Two lines are enough: your work, for how long.</span></label>
+          <textarea id="lavoro" name="lavoro"></textarea>
+        </div>
+
+        <div class="campo">
+          <label for="tipo">What kind of business the site is for <span class="aiuto">For example: bed and breakfast, engineering practice, workshop, farm stay.</span></label>
+          <input type="text" id="tipo" name="tipo" />
+        </div>
+
+        <div class="campo">
+          <label for="localita">Where <span class="aiuto">Town and province, or the area you work in.</span></label>
+          <input type="text" id="localita" name="localita" />
+        </div>
+
+        <div class="esca" aria-hidden="true">
+          <label for="website">Do not fill in this field</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="consenso">
+          <input type="checkbox" id="consenso" name="consenso" required />
+          <label for="consenso">I have read the <a href="https://en.aim-vns.com/privacy.html" target="_blank" rel="noopener">privacy policy</a> and I consent to my data being processed so that this request can be answered.</label>
+        </div>
+
+        <button type="submit" class="bottone" id="invia">Request the code</button>
+        <p class="esito" id="esito" role="status"></p>
+      </form>
+
+      <p class="nota-azione" style="margin-top:28px;">Already have a code? <a href="https://site-generator.aim-vns.com" style="color:#A0782A;text-decoration:underline;text-underline-offset:3px;" target="_blank" rel="noopener">Open the configurator</a>.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="footer-brand"><span>AI'</span>M BY VNS</span>
+    <nav class="footer-links">
+      <a href="https://en.aim-vns.com">Home</a>
+      <a href="/digital-suite">Digital Suite</a>
+      <a href="https://en.aim-vns.com/resources">Resources</a>
+      <a href="https://en.aim-vns.com/privacy.html">Privacy</a>
+    </nav>
+    <span class="footer-copy">&copy; 2026 AI&apos;m by VNS &middot; Vittorio Negri Services</span>
+  </footer>
+  <script>
+    (function () {
+      var form = document.getElementById('codice-form');
+      var bottone = document.getElementById('invia');
+      var esito = document.getElementById('esito');
+
+      function mostra(testo, classe) {
+        esito.textContent = testo;
+        esito.className = 'esito ' + classe;
+      }
+
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+
+        var email = document.getElementById('email').value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          mostra('Please check the email address: without it we cannot answer you.', 'ko');
+          return;
+        }
+        if (!document.getElementById('consenso').checked) {
+          mostra('We need your consent to process the data in order to answer you.', 'ko');
+          return;
+        }
+
+        var messaggio =
+          'SITE GENERATOR CODE REQUEST\n' +
+          'What they do: ' + (document.getElementById('lavoro').value.trim() || '-') + '\n' +
+          'Business type for the site: ' + (document.getElementById('tipo').value.trim() || '-') + '\n' +
+          'Where: ' + (document.getElementById('localita').value.trim() || '-');
+
+        bottone.disabled = true;
+        mostra('Sending...', 'ok');
+
+        fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('nome').value.trim(),
+            email: email,
+            message: messaggio,
+            source: 'digital-suite/site-generator EN',
+            website: document.getElementById('website').value
+          })
+        }).then(function (r) {
+          if (!r.ok) { throw new Error('response ' + r.status); }
+          return r.json();
+        }).then(function () {
+          form.reset();
+          bottone.disabled = false;
+          mostra('Request received. We will write to the address you gave us.', 'ok');
+        }).catch(function () {
+          bottone.disabled = false;
+          mostra('Sending failed. Write to info@aim-vns.com and we will take care of it.', 'ko');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
