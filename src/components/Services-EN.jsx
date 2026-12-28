@@ -1,6 +1,11 @@
 ﻿// Services-EN.jsx, AI'm by VNS EN
 // v3.1, new package ladder (Starter, Complete website, Growth as an upgrade), november 2026
 import { useEffect, useRef } from 'react'
+import listino from '../../prezzi.json'
+
+// I prezzi stanno in prezzi.json: li leggono queste schede e il generatore che
+// li scrive nel pre-render e nello schema di index.html.
+const prezzoDi = (n) => (listino.pacchetti.find((p) => p.nome === n) || {}).etichetta || ''
 
 const packages = [
   {
@@ -14,7 +19,7 @@ const packages = [
       'Second check at 30 days to measure improvements',
       'Google Business Profile recommendations',
     ],
-    prezzo: 'From 290 EUR',
+    prezzo: prezzoDi('Starter'),
     prezzoSub: 'One-off payment · No subscription',
     cta: 'Request your audit',
     highlight: false,
@@ -34,7 +39,7 @@ const packages = [
       'Preview ready within 3 days of receiving all the material',
       'Check at 30 days to measure improvements',
     ],
-    prezzo: 'From 800 EUR',
+    prezzo: prezzoDi('Complete website'),
     prezzoSub: 'One-off payment · No subscription',
     cta: 'Talk about your project',
     highlight: false,
@@ -51,7 +56,7 @@ const packages = [
       'Corrective actions included',
       'Ongoing support by email',
     ],
-    prezzo: 'From 900 EUR',
+    prezzo: prezzoDi('Growth'),
     prezzoSub: 'Annual subscription · Added to Complete website',
     nota: 'Together with Complete website: 10% off the total of the first year.',
     cta: 'Talk about your project',
@@ -150,7 +155,7 @@ export default function Services() {
         </div>
         <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '11px', color: '#AAAAAA',
           letterSpacing: '0.1em', textTransform: 'uppercase', marginTop: '1.5rem', textAlign: 'center' }}>
-          All prices exclude VAT · Additional language 150 EUR · Annual subscription: renew or cancel before the renewal date
+          All prices exclude VAT · Additional language {listino.linguaAggiuntiva} EUR · Annual subscription: renew or cancel before the renewal date
         </p>
         <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#AAAAAA',
           lineHeight: 1.7, margin: '1rem auto 0', maxWidth: '720px', textAlign: 'center' }}>

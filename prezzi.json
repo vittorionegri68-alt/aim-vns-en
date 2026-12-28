@@ -1,0 +1,14 @@
+{
+  "valuta": "EUR",
+  "simbolo": "EUR",
+  "ivaInclusa": false,
+  "linguaAggiuntiva": 150,
+  "intro": "Prices",
+  "coda": "Additional language {lingua} EUR. All prices exclude VAT.",
+  "ancora": "<h2>Services</h2>",
+  "pacchetti": [
+    { "nome": "Starter", "minPrice": 290, "etichetta": "From 290 EUR", "prerender": "Starter: from 290 EUR, one-off payment" },
+    { "nome": "Complete website", "minPrice": 800, "etichetta": "From 800 EUR", "prerender": "Complete website: from 800 EUR, one-off payment" },
+    { "nome": "Growth", "minPrice": 900, "etichetta": "From 900 EUR", "ricorrenza": "P1Y", "prerender": "Growth: from 900 EUR per year, annual subscription added to the Complete website" }
+  ]
+}
