@@ -57,7 +57,7 @@ git branch --set-upstream-to=origin/main main
 
 ## File obbligatori (verificare prima di ogni deploy)
 - index.html (shell Vite, unico entry point)
-- public/robots.txt (due blocchi: visibilita' con Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Meta-WebIndexer, Meta-ExternalFetcher, MistralAI-Index, MistralAI-User, DuckAssistBot, Applebot, Amzn-SearchBot, Amzn-User; addestramento con GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, Meta-ExternalAgent, MistralAI-Training, Amazonbot. Mai anthropic-ai ne' cohere-ai, token legacy senza effetto. Standard skill master-website-generator v4.8)
+- public/robots.txt (due blocchi: visibilita' con Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Meta-WebIndexer, Meta-ExternalFetcher, MistralAI-Index, MistralAI-User, DuckAssistBot, Applebot, Amzn-SearchBot, Amzn-User; addestramento con GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, Meta-ExternalAgent, MistralAI-Training, Amazonbot, CCBot. Mai anthropic-ai ne' cohere-ai, token legacy senza effetto. Standard skill master-website-generator v4.8)
 - public/sitemap.xml (no changefreq, no priority)
 - public/llms.txt (con sezione AI Permissions)
 - public/ai.txt
@@ -71,12 +71,13 @@ NON modificare schema senza leggere il documento di contesto aggiornato.
 
 ## GA4
 ID: G-NQ5G31HN3T
-Configurazione: Consent Mode v2 con ad_storage, ad_user_data, ad_personalization e analytics_storage tutti 'denied',
-dichiarato prima del caricamento di gtag.js, piu' allow_google_signals: false e
-allow_ad_personalization_signals: false nel config. Verificato in browser: nessun cookie, ping con gcs=G100.
-Il blocco GA4 e' in due file: index.html e public/resources/index.html.
+Configurazione: Consent Mode v2 con ad_storage, ad_user_data, ad_personalization e
+analytics_storage tutti 'denied', dichiarato prima del caricamento di gtag.js, piu'
+allow_google_signals: false e allow_ad_personalization_signals: false nel config.
+Effetto verificato in browser: nessun cookie scritto, ping con gcs=G100. Il prezzo e'
+che il client id non persiste, quindi nessun riconoscimento dei visitatori che tornano.
+Il blocco GA4 e' presente in due file: index.html e public/resources/index.html.
 Vanno aggiornati tutti e due.
-
 ## Calendly
 CTA principale: https://calendly.com/aim-vns-info/30min
 
